@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sistema de personal de guardia y detenidos, Alcaidía Lavalle">
+  <meta name="color-scheme" content="light">
+  <title>Alcaidía Lavalle · Personal y detenidos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Ir al contenido</a>
+
+  <header class="encabezado">
+    <div class="marca">
+      <span class="marca-titulo">Alcaidía Lavalle</span>
+      <span class="marca-sub">Personal y detenidos</span>
+    </div>
+    <div class="usuario-bloque" id="usuario-bloque" hidden>
+      <span id="usuario" class="usuario"></span>
+      <button class="btn sec chico" id="btn-salir" type="button">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <nav id="nav-principal" aria-label="Principal" hidden>
+    <ul>
+      <li><a href="#/dashboard">Resumen</a></li>
+      <li><a href="#/personal">Personal</a></li>
+      <li><a href="#/detenidos">Detenidos</a></li>
+      <li><a href="#/parte">Parte de relevo</a></li>
+    </ul>
+  </nav>
+
+  <main id="app" tabindex="-1">
+    <p class="suave">Cargando…</p>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
